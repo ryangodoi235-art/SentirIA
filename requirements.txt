@@ -1,0 +1,5 @@
+# Referência para reproduzir o Space ZeroGPU.
+# O Spaces também gerencia Gradio, PyTorch e o pacote spaces.
+transformers==4.57.6
+huggingface-hub==0.36.2
+sentencepiece==0.2.0
